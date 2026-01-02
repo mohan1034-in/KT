@@ -5,3 +5,4 @@ seaborn
 scikit-learn
 statsmodels
 catboost
+numpy==2.0.0
